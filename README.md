@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Wilson👋</h1>
 
 <p align="center">
-I bridge <b>Technology</b>, <b>Design</b>, and <b>Storytelling</b> — a Computer Science student at BINUS University, driven by curiosity and a constant urge to keep learning, especially in tech.
+I speak in <b>code</b>, I think in <b>stories</b> — a Computer Science student at BINUS University, driven by curiosity and a constant urge to keep learning, especially in tech.
 </p>
 
 ---
